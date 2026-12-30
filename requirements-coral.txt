@@ -1,4 +1,4 @@
 # Optional: only for the Coral Edge TPU experiment in src/hand_skeleton/vision/coral_tracker.py
 numpy>=1.26.4,<2.2
 opencv-python-headless>=4.9.0
-ai-edge-litert>=2.0.0
+ai-edge-litert>=2.5.0
